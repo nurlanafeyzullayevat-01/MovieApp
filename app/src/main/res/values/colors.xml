@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name= "red">#E21221</color>
+    <color name="black3">#181A20</color>
+    <color name= "black2">#35383F</color>
+    <color name="white2">#FFFFFF</color>
+    <color name="boz">#1F222A</color>
+    <color name="boz2">#9E9E9E</color>
+    <color name="red2">#C1232F</color>
+    <color name="blue">#43A047</color>
+    <color name="blue2">#40BFFF</color>
+    <color name="boz3">#9098B1</color>
+    <color name="pembe">#FB7181</color>
+    <color name="qirmizi">#E21221</color>
+    <color name="grey">#35383F</color>
+    <color name="white3">#E0E0E0</color>
+    <color name="backboz">#616161</color>
+    <color name="blac">#04060F</color>
+    <color name="white4">#FAFAFA</color>
+    <color name="boz5">#424242</color>
+    <color name="white6">#04060F</color>
+    <color name="redd">#FFE41120</color>
+
+</resources>

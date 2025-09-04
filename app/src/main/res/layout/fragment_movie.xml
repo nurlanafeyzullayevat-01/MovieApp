@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/black3"
+    tools:context=".movie.MovieFragment">
+
+
+    <TextView
+        android:id="@+id/textViewchange"
+        android:layout_width="360dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="64dp"
+        android:layout_marginEnd="22dp"
+        android:drawableStart="@drawable/oxxx"
+        android:drawableEnd="@drawable/lupaaa"
+        android:drawablePadding="18dp"
+        android:text="TopRated"
+        android:textColor="@color/white"
+        android:textSize="22dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTop"
+        android:layout_width="391dp"
+        android:layout_height="753dp"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginBottom="1dp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewchange"
+        app:layout_constraintVertical_bias="0.0"
+        app:spanCount="2" />
+
+    <LinearLayout
+        android:id="@+id/geri"
+        android:layout_width="31dp"
+        android:layout_height="26dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/rvTop"
+        app:layout_constraintStart_toStartOf="@+id/textViewchange"
+        app:layout_constraintTop_toTopOf="@+id/textViewchange">
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
